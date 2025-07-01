@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>WORLDPRESS</title>
+  <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+	<header>
+		<i class="fa-brands fa-wordpress-simple fa-beat-fade"></i>
+		WORLDPRESS
+	</header>
+	<div class="navbar">		
+		<!-- <div class="logo"></div> -->
+		<div class="home">
+			<i class="fa-solid fa-house" style="color: #0f0f0f;"></i>
+		<a href="#" onclick="reload()">HOME</a>
+	    </div>
+		<div class="newspaper">
+			<i class="fa-regular fa-newspaper" style="color: #080808;"></i>
+        <a href="#">NEWSPAPER</a>
+        </div>
+		<div class="live">
+			<i class="fa-solid fa-tv" style="color: #050505;"></i>
+			     <a href="#">LIVE TELECAST</a>
+		</div>
+		<div class="login">
+			<i class="fa-solid fa-right-to-bracket" style="color: #0d0c0c;"></i>
+			<a href="login.html">LOGIN</a>
+		</div>
+		<div class="setting">
+			<i class="fa-solid fa-gear" style="color: #080808;"></i>
+		</div>
+	</div>
+	<div class="mainbox">
+		<div class="first">
+			<div class="shadow">
+			<p id="boxheading">NEWS FROM CONTINENTS</p>
+			<ul>
+				<li>
+					<i class="fa-solid fa-globe fa-spin fa-spin-reverse" style="color: #DEB992;"></i>
+					<a href="https://www.aljazeera.com/asia/">ASIA</a></li>
+				<li>
+					<i class="fa-solid fa-globe fa-spin fa-spin-reverse" style="color: #DEB992;"></i>
+					<a href="https://euobserver.com/?gclid=EAIaIQobChMI_JGij6megwMVROsWBR0QcgVMEAAYASAAEgL4fPD_BwE" >EUROPE</a></li>
+				<li>
+					<i class="fa-solid fa-globe fa-spin fa-spin-reverse" style="color: #DEB992;"></i>
+					<a href="https://apnews.com/hub/north-america">NORTH AMERICA</a></li>
+				<li>
+					<i class="fa-solid fa-globe fa-spin fa-spin-reverse" style="color: #DEB992;"></i>
+					<a href="https://www.usnews.com/topics/locations/south_america">SOUTH AMERICA</a></li>
+				<li>
+					<i class="fa-solid fa-globe fa-spin fa-spin-reverse" style="color: #DEB992;"></i>
+					<a href="https://www.africanews.com/">AFRICA</a></li>
+				<li>
+					<i class="fa-solid fa-globe fa-spin fa-spin-reverse" style="color: #DEB992;"></i>
+					<a href="#">OCEANIA</a></li>
+				<li>
+					<i class="fa-solid fa-globe fa-spin fa-spin-reverse" style="color: #DEB992;"></i>
+					<a href="https://www.cnn.com/world/australia">AUSTRALIA</a></li>
+			</ul>
+			</div>
+		</div>
+		<div class="second">
+      <h1></h1>
+
+<!-- Flickity HTML init -->
+<!-- Flickity HTML init -->
+<div class="carousel" data-flickity='{ "autoPlay": true }'>
+  <div class="carousel-cell" id="imageadd1" ></div>
+<div class="carousel-cell" id="imageadd1"></div>
+  <div class="carousel-cell" id="imageadd1"></div>
+  <div class="carousel-cell" id="imageadd1"></div>
+  <div class="carousel-cell" id="imageadd1"></div>
+</div>
+		</div>
+		<div class="third">
+			<div class="shadow2">
+			<p id="boxheading2">NEWSPAPER'S LANGUAGES</p>
+			<ul>
+				<li><a href="#">
+					<i class="fa-regular fa-hand-point-right fa-sm" style="color:#DEB992"></i>
+					ENGLISH
+				</a></li>
+				<li><a href="#">
+					<i class="fa-regular fa-hand-point-right fa-sm" style="color:#DEB992"></i>
+				      HINDI
+				</a></li>
+				<li>
+					<i class="fa-regular fa-hand-point-right fa-sm" style="color:#DEB992";></i>
+					<a href="#">TELUGU</a>
+				</li>
+				<li>
+					<i class="fa-regular fa-hand-point-right fa-sm" style="color:#DEB992";></i>
+					<a href="#">MALAYALAM</a>
+				</li>
+				<li>
+					<i class="fa-regular fa-hand-point-right fa-sm" style="color:#DEB992";></i>
+					<a href="#">ASSAMESE</a>
+				</li>
+				<li>
+					<i class="fa-regular fa-hand-point-right fa-sm" style="color:#DEB992";></i>
+					<a href="#">TAMIL</a>
+				</li>
+				<li>
+					<i class="fa-regular fa-hand-point-right fa-sm" style="color:#DEB992";></i>
+					<a href="#">MARATHI</a>
+				</li>
+				<li> 
+					<i class="fa-regular fa-hand-point-right fa-sm" style="color:#DEB992";></i>
+					<a href="#">GUJRATI</a>
+				</li>
+				<li>
+					<i class="fa-regular fa-hand-point-right fa-sm" style="color:#DEB992";></i>
+					<a href="#">SPANISH</a>
+				</li>
+				<li>
+					<i class="fa-regular fa-hand-point-right fa-sm"style="color:#DEB992";></i>
+					<a href="#">ARABIC</a>
+				</li>
+			</ul>
+			</div>
+		</div>
+	</div>
+	<div class="weather">
+		<a class="weatherwidget-io" href="https://forecast7.com/en/28d5477d39/noida/" data-label_1="NOIDA" data-label_2="WEATHER" data-font="Verdana" data-icons="Climacons Animated" data-theme="pillows" >NOIDA WEATHER</a>
+	
+	</div>
+	<main>
+        <div class="top-news">
+	        <div>
+				<input id="input" placeholder="worldpress">
+				<button id="button">search</button>
+			</div>
+	   </div>
+		</div>
+		<div class="cards-container" id="cards-container" style="display: flex; margin-left: 20px;margin-right: 20px;">
+
+		</div>
+	</main>
+	<template id="template-news">
+		<div class="card">
+			<div class="card-header">
+				<img src="http://via.placeholder.com/400X200" alt="news-image" id="news-image">
+			</div>
+			<div class="card-content">
+				<h3 class="news-title" id="news-title">this is title</h3>
+				<h4 class="news-source" id="news-source">date time</h4>
+				<p id="news-content">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+			</div>
+		</div>
+
+	</template>
+	
+	<footer>
+		<H6 style="margin: 0px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">ALL COPYRIGHT BELONGS TO THERE RESPECTIVE SOURCE</H6>
+		<p style="margin: 0px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Feedback or Issue Report<input type="text" name="" id="feedback"></p>
+	</footer>
+	<!-- ------------------------------------ -->
+	<script>
+		!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src='https://weatherwidget.io/js/widget.min.js';fjs.parentNode.insertBefore(js,fjs);}}(document,'script','weatherwidget-io-js');
+		</script>
+  <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>

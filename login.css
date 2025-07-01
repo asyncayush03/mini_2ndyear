@@ -1,0 +1,56 @@
+.mainbox{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: antiquewhite;
+    background-image: url(https://c1.wallpaperflare.com/preview/1021/862/549/newspaper-le-monde-background-old.jpg);
+    background-repeat: repeat-x;
+    background-size: contain;
+
+}
+.login{
+    height: 500px;
+    width:500px;
+    background-color: rgba(221, 209, 189, 0.94);
+    text-align: center;
+    display: flex;
+    justify-content: center;  
+    align-items: center;
+
+   
+}
+
+/* form.username{
+    padding: 30px;
+} */
+#username{
+   text-align: left;
+    margin: 30px;
+    transition: width;
+}
+#username:hover{
+    width: 300px;
+}
+#password{
+ 
+    margin: 30px;
+    transition: width;
+
+}
+#password:hover{
+    width: 300px;
+}
+
+#submit{
+    margin: 30px;
+   
+}
+
+
+
+body{
+    background-image: url(https://c1.wallpaperflare.com/preview/1021/862/549/newspaper-le-monde-background-old.jpg);
+    background-repeat: repeat;
+    background-size: contain;
+}

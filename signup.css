@@ -1,0 +1,36 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://c1.wallpaperflare.com/preview/1021/862/549/newspaper-le-monde-background-old.jpg);
+    background-repeat: repeat-x;
+    background-size: cover;
+ 
+  
+}
+.box{
+    height: 1000px;
+    width: 800px;
+    background-color: beige;
+    color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://c1.wallpaperflare.com/preview/1021/862/549/newspaper-le-monde-background-old.jpg);
+}
+.signup{
+    height: 500px;
+    width: 500px;
+    background-color: rgba(221, 209, 189, 0.89);
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+}

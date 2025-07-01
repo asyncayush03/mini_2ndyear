@@ -1,0 +1,313 @@
+*{
+    padding: 0%;
+    margin: 0%;
+  }
+  body{
+      width: 1258px;
+    background-color:#eae1c8;
+  
+  }
+  a{
+      text-decoration: none;
+      color:rgb(2, 2, 2);
+      ;
+  }
+  header{
+      font-size: 36px;
+      background-color:#44322b;
+      color:rgb(0, 0, 0);
+      text-align: center;
+      text-shadow: 40px;
+      width: 1258px;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-weight: bold;
+  }
+  .navbar{
+      background-color:#7b7065;
+      color: rgb(219, 216, 220);
+      height: 30px;
+      display: flex;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-weight:800;
+  }
+  /* .logo{
+      background-image:url(logo.jpeg); ;
+      background-size: contain;
+      width: 120px;
+      height: 60px;
+      background-repeat: no-repeat;
+  } */
+  .home{
+    margin-top: 5px;
+    margin-left: 20px;
+  }
+  .newspaper{
+    margin-top: 5px;
+    padding-left: 30px;
+  }
+  .live{
+    margin-top: 5px;
+    padding-left: 30px;
+  }
+  .login{
+    margin-top: 5px;
+    padding-left: 30px;
+  }
+  .setting{
+    font-size: 23px;
+    margin-left: 660px;
+  }
+  .mainbox{
+    
+    background-size: cover;
+      height: 450px;
+      width: 1200px;
+    display: flex;
+  }
+  .first{
+    background-color:#9d8b70;
+    margin-top: 5px;
+      width: 300px;
+      height: 450px;
+      text-decoration: none;
+      border-radius: 5%;
+      margin-left: 20px;
+  }
+  .shadow{
+      width: 225px;
+      height: 450px;
+      box-shadow: 1px 2px 3px gray;
+      border-radius: 5%;   
+    margin-left: 10px; 
+  }
+  #boxheading{
+    padding-top: 10px;
+    padding-left: 10px;
+    /* font-family:cursive; */
+    font-weight: 900;
+    color:#0a0909;
+    
+  }
+  
+  li{
+      margin: 15px;
+    list-style: none;
+    font-family: cursive;
+  }
+  .second{
+   
+  
+      width: 950px;
+      height: 550px;
+  
+  }
+  /*     --------------------- */
+  /* external css: flickity.css */
+  
+  
+  /* external css: flickity.css */
+  
+  .carousel {
+    margin-left: 10px;
+    background:#a1856e6b;
+    border-radius: 20px;
+    background: linear-gradient(45deg,#FFFFFF,#ffffffe1,#eadec2,white,white);
+    animation:gradient 0.5s ease infinite;
+    background-size: 300%;
+  }
+  
+  
+  .carousel-cell {
+    margin: 30px;
+    width: 70%;
+    height: 400px;
+    margin-right: 10px;
+    background: rgb(32, 36, 32);
+    border-radius: 5px;
+    counter-increment: gallery-cell;
+  }
+  /* cell number */
+  .carousel-cell:before {
+    display: block;
+    text-align: center;
+    line-height: 300px;
+    font-size: 80px;
+    color: rgb(253, 247, 247);
+  }
+  #imageadd1{
+    background-image: url(image2worlpress.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+  
+  
+  /* cell number */
+  
+  /* ------------------------------------------ */
+  .secfirst{
+      width: 800px;
+      height: 500px;
+    display: flex;
+  }
+  
+  .secshadow{
+      height: 475px;
+      width: 825px;
+      text-shadow: 1px 2px 3px gray;
+  }
+  .secsecond{
+      width: 690px;
+  }
+  .news1{
+      height: 425px;
+      width: 250px;
+      margin: 20px;
+      /* background-color:#b25a5a; */
+      background: linear-gradient(45deg,#FFFFFF,#FFFFFF,#b3babc,white,white);
+      box-shadow: 1px 2px 3px gray;
+      border-radius: 5%;
+      color: white ;
+  }
+  .news2{
+      height: 425px;
+      width: 250px;
+      margin: 20px;
+      background-color: #cff3e1;
+      box-shadow: 1px 2px 3px gray;
+      border-radius: 5%;
+      color: white ;
+  }
+  .news3{
+      height: 425px;
+      width: 250px;
+      margin: 20px;
+      background-color: #296346;
+      box-shadow: 1px 2px 3px gray;
+      border-radius: 5%;
+      color: white ;
+  }
+  .third{
+    margin-top: 5px;
+      width: 250px;
+      height: 450px;
+    text-decoration-color: black;
+    margin-left: 10px;
+    background-color: #9f8c72;
+    border-radius: 10%;
+  
+  }
+  #boxheading2{
+    padding-top: 20px;
+    padding-left: 10px;
+    /* font-family: cursive; */
+    color:#DEB992;
+    font-weight: 900;
+  }
+  .shadow2{
+      width: 225px;
+      height: 450px;
+      box-shadow: 1px 2px 3px gray;
+      border-radius: 10%;
+  }
+  .weather{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    height: 100px;
+  }
+  footer{
+      background-color:#dfc396bc;
+      text-align: center;
+      font-size: 16px;
+      height: 100px;
+      color: rgb(111, 105, 105);
+  }
+  .topnews{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 30px;
+  }
+  .newsdiv{
+    width:150px;
+    height:150px;
+    border: solid;
+    border-color: #0a0909;
+    border-radius: 20px;
+    border-color: #dfc396bc;
+  }
+  .post{
+    font-size: 30px;
+    display: flex;
+   border-color: #0a0909;
+   border-radius: 10px;
+   border: 2px solid;
+   position:sticky;
+   top:400px;
+   left: 1100px;
+   width: 140px;
+  justify-content: space-between;
+  color:#0a0909;
+  background-color:white;
+  }
+  main{
+    padding-block: 20px;
+    margin-top: 20px;
+    }
+  .cards-container{
+    justify-content: space-between;
+    flex-wrap: wrap;
+    row-gap: 20px;
+    align-items: start;
+  }
+  .card{
+    width:360px;
+    min-height: 300px;
+    box-shadow: 0 0 4px #d4ecff;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #ffffff;
+    overflow: hidden;
+    
+  }
+  .card:hover{
+    box-shadow: 1px 1px 8px #070707;
+    background-color: #f9fdff;
+    transform: translateY(-px);
+    transition: all 0.3s ease;
+  }
+  .card-header img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  
+  }
+  .card-content{
+    padding: 10px;
+  }
+  .news-source{
+    margin-block:10px ;
+  }
+  .top-news{
+    display: flex;
+    margin-bottom: 30px;
+    justify-content: center;
+  }
+  input{
+    width: 400px;
+    height: 40px;
+    font-size: 20px;
+    border-radius: 50px;
+    padding-left: 3px;
+    box-shadow: 2px 2px 2px black;
+  }
+  button{
+    font-size: 27px;
+    border-radius: 15px;
+    background-color: #5d9ae8;
+    padding: 5px;
+    box-shadow: 2px 2px 2px rgb(7, 7, 7);
+    transition: all 0.2s ease;
+  }
+  button:active{
+    transform:translateY(-5px);
+  }
